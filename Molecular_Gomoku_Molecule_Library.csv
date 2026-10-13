@@ -1,0 +1,73 @@
+ID,Index,Name,SMILES
+M01,1,Benzene,c1ccccc1
+M02,2,Toluene,Cc1ccccc1
+M03,3,Ethylbenzene,CCc1ccccc1
+M04,4,Styrene,C=Cc1ccccc1
+M05,5,Phenol,Oc1ccccc1
+M06,6,Anisole,COc1ccccc1
+M07,7,Aniline,Nc1ccccc1
+M08,8,Benzoic acid,O=C(O)c1ccccc1
+M09,9,Methyl benzoate,COC(=O)c1ccccc1
+M10,10,Ethyl benzoate,CCOC(=O)c1ccccc1
+M11,11,Benzaldehyde,O=Cc1ccccc1
+M12,12,Acetophenone,CC(=O)c1ccccc1
+M13,13,Benzyl alcohol,OCc1ccccc1
+M14,14,Salicylic acid,O=C(O)c1ccccc1O
+M15,15,Catechol,Oc1ccccc1O
+M16,16,Resorcinol,Oc1cccc(O)c1
+M17,17,Hydroquinone,Oc1ccc(O)cc1
+M18,18,p-Cresol,Cc1ccc(O)cc1
+M19,19,o-Cresol,Cc1ccccc1O
+M20,20,Vanillin,COc1cc(C=O)ccc1O
+M21,21,Eugenol,C=CCc1ccc(O)c(OC)c1
+M22,22,Guaiacol,COc1ccccc1O
+M23,23,Aspirin,CC(=O)Oc1ccccc1C(=O)O
+M24,24,Acetanilide,CC(=O)Nc1ccccc1
+M25,25,Acetaminophen,CC(=O)Nc1ccc(O)cc1
+M26,26,Ibuprofen,CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O
+M27,27,Naphthalene,c1ccc2ccccc2c1
+M28,28,1-Naphthol,Oc1cccc2ccccc12
+M29,29,2-Naphthol,Oc1ccc2ccccc2c1
+M30,30,Quinoline,c1ccc2ncccc2c1
+M31,31,Isoquinoline,c1ccc2cnccc2c1
+M32,32,Pyridine,n1ccccc1
+M33,33,Furan,c1occc1
+M34,34,Thiophene,c1ccsc1
+M35,35,Imidazole,c1ncc[nH]1
+M36,36,Caffeine,CN1C(=O)N(C)c2ncn(C)c2C1=O
+M37,37,Caprolactam,O=C1CCCCCN1
+M38,38,Cyclohexanone,O=C1CCCCC1
+M39,39,Cyclohexanol,OC1CCCCC1
+M40,40,Cyclohexane,C1CCCCC1
+M41,41,Ethanol,CCO
+M42,42,1-Propanol,CCCO
+M43,43,2-Propanol,CC(O)C
+M44,44,1-Butanol,CCCCO
+M45,45,Acetone,CC(=O)C
+M46,46,Acetic acid,CC(=O)O
+M47,47,Propionic acid,CCC(=O)O
+M48,48,Ethyl acetate,CCOC(=O)C
+M49,49,Methyl acetate,COC(=O)C
+M50,50,Ethylene glycol,OCCO
+M51,51,Glycerol,OCC(O)CO
+M52,52,Lactic acid,CC(O)C(=O)O
+M53,53,Citric acid,O=C(O)CC(O)(CC(=O)O)C(=O)O
+M54,54,Acetamide,CC(=O)N
+M55,55,Urea,NC(=O)N
+M56,56,Methyl methacrylate,C=C(C)C(=O)OC
+M57,57,Acrylonitrile,C=CC#N
+M58,58,Tetrahydrofuran,C1CCOC1
+M59,59,"1,4-Dioxane",O1CCOCC1
+M60,60,Morpholine,O1CCNCC1
+M61,61,Piperidine,N1CCCCC1
+M62,62,Piperazine,N1CCNCC1
+M63,63,Indole,c1ccc2[nH]ccc2c1
+M64,64,Indazole,c1ccc2[nH]ncc2c1
+M65,65,Nitrobenzene,[O-][N+](=O)c1ccccc1
+M66,66,Biphenyl,c1ccc(cc1)c2ccccc2
+M67,67,2-Phenylethanol,OCCc1ccccc1
+M68,68,Propylbenzene,CCCc1ccccc1
+M69,69,Benzamide,NC(=O)c1ccccc1
+M70,70,Methyl salicylate,COC(=O)c1ccccc1O
+M71,71,Phenyl acetate,CC(=O)Oc1ccccc1
+M72,72,Ethyl phenylacetate,CCOC(=O)Cc1ccccc1
