@@ -1,0 +1,4 @@
+# Gerald_modified.ipynb caches (image arrays, embeddings, probabilities, weights) when run locally
+cache/
+.ipynb_checkpoints/
+__pycache__/
